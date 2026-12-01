@@ -1,10 +1,12 @@
 # 奶蛙桌宠
 
-一只金黄色、奶油肚皮的奶蛙。把鼠标移上去，它会立刻眯眼张嘴，两只手按住肚皮，站在原地笑得直抖。
+一只金黄色、奶油肚皮的奶蛙。思考时，它一只手抵着下巴，另一只手托住手肘，偶尔抬眼看一下。把鼠标移上去，它会立刻眯起眼睛，双手捧着肚子笑。
 
-[在 ChatGPT Pets 领养奶蛙](https://chatgpt.com/s/sharepet_6b0e59f3b670819187b6ef4aa4f16404) · [打开透明图集](spritesheet.png) · [看全部动作](previews/all-states.gif)
+[在 ChatGPT Pets 领养奶蛙](https://chatgpt.com/s/sharepet_6b0e59f3b670819187b6ef4aa4f16404) · [下载 v1.0.1 完整 ZIP](https://github.com/mark-yjx/naiwa-pet/archive/refs/tags/v1.0.1.zip) · [打开透明图集](spritesheet.png) · [看全部动作](previews/all-states.gif)
 
-![奶蛙的五帧捧腹笑循环](previews/belly-laugh.gif)
+| 托腮思考 | 悬停捧腹笑 |
+| --- | --- |
+| ![奶蛙托着下巴，轻轻抬眼](previews/thinking.gif) | ![奶蛙双手捧腹大笑](previews/belly-laugh.gif) |
 
 ## 领养与导入
 
@@ -22,7 +24,7 @@
 | --- | --- | --- |
 | `idle` | 待机 | 6 |
 | `running-right`、`running-left` | 向右跑、向左跑 | 每个方向 8 |
-| `waving` | 招手 | 4 |
+| `waving` | 托腮思考 | 4 |
 | `jumping` | 这只奶蛙的悬停捧腹笑 | 5 |
 | `failed`、`waiting` | 泄气、等待回应 | 8、6 |
 | `running`、`review` | 工作中、检查 | 各 6 |
